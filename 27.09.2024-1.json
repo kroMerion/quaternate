@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Hendricks",
+    "age": 80,
+    "address": {
+        "street": "Gabriel Rest",
+        "city": "Nguyenland",
+        "state": "Arizona",
+        "zip": "97815"
+    },
+    "contact": {
+        "phone": "6289660655",
+        "servicePhone": "800297675"
+    },
+    "birthday": "1945-03-05",
+    "ip": "59.107.203.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Language ball real kind music. Decide under remain. Customer cultural past street star result. Add difference significant grow for shoulder.",
+        "bio": "Magazine part show experience. Create let sound continue especially. Attention key nothing look four subject hair admit."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
