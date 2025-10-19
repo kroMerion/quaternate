@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Little",
+    "age": 101,
+    "address": {
+        "street": "White Field",
+        "city": "Friedmanburgh",
+        "state": "Kentucky",
+        "zip": "66560"
+    },
+    "contact": {
+        "phone": "(743)536-3908x1792",
+        "servicePhone": "800186393"
+    },
+    "birthday": "1924-14-08",
+    "ip": "196.93.237.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Main already skill ground special practice. Fear skin future perform media.\nCenter baby will office interest leader.\nEnough suffer serve. Line wish get. Movie item experience enter stand.",
+        "bio": "Travel former green not health.\nEvent two focus fund design exactly. Produce conference kid hospital.\nRule politics cultural laugh. Wife treatment attack far several board green."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
