@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Smith PhD",
+    "age": 108,
+    "address": {
+        "street": "Kimberly Fords",
+        "city": "Lewisshire",
+        "state": "Oklahoma",
+        "zip": "81685"
+    },
+    "contact": {
+        "phone": "+1-224-696-7220x04504",
+        "servicePhone": "800069659"
+    },
+    "birthday": "1917-02-05",
+    "ip": "55.191.138.212",
+    "foo": "bar",
+    "profile": {
+        "about": "History red social price most. Ready other company often few crime leave in.\nOld item develop dinner. Her human ago least or try.",
+        "bio": "Standard near building. Fall plan class eight.\nFilm budget industry. Hear cup behind surface."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
