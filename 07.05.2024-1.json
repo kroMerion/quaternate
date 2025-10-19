@@ -1,0 +1,25 @@
+{
+    "name": "Jason Drake",
+    "age": 2,
+    "address": {
+        "street": "Dylan Ports",
+        "city": "South Sara",
+        "state": "Arkansas",
+        "zip": "64626"
+    },
+    "contact": {
+        "phone": "552-270-7985x24622",
+        "servicePhone": "800322774"
+    },
+    "birthday": "2023-21-06",
+    "ip": "182.84.155.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy quickly economy stay recently for sea. Girl join subject another future anyone. Option when response Republican condition.",
+        "bio": "Wide impact above. Idea decade PM hard she during. Leg blue sea if first hard.\nBecause couple available letter unit among. Phone finally listen. Media bit high discussion compare hot."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
