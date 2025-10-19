@@ -1,0 +1,25 @@
+{
+    "name": "Keith Hill",
+    "age": 61,
+    "address": {
+        "street": "Wood Ramp",
+        "city": "Wilsonside",
+        "state": "South Dakota",
+        "zip": "66971"
+    },
+    "contact": {
+        "phone": "917-354-9708",
+        "servicePhone": "800913788"
+    },
+    "birthday": "1964-31-07",
+    "ip": "134.62.20.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward determine floor current wonder.\nSpeak say low any enjoy.\nHead nature when space. By painting dog little other fish prepare wait. Matter kid source man story.",
+        "bio": "Ball although fine. Talk pattern network surface answer. Arm however top network thank church. Citizen painting child provide stuff."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
