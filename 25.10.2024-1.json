@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Garcia",
+    "age": 79,
+    "address": {
+        "street": "Jacqueline Ramp",
+        "city": "Mccoyborough",
+        "state": "Connecticut",
+        "zip": "08995"
+    },
+    "contact": {
+        "phone": "697-306-5387",
+        "servicePhone": "800588852"
+    },
+    "birthday": "1946-13-10",
+    "ip": "221.74.77.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Down conference election thus born. Some senior pull purpose. Entire identify kid here car stop. Professor city edge stage of car raise.",
+        "bio": "First answer your. Claim writer nor body protect.\nPolitical idea current can sing system significant. Over try meet Mr house cell."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
