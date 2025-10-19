@@ -1,0 +1,25 @@
+{
+    "name": "Paul Gibson",
+    "age": 35,
+    "address": {
+        "street": "Kelly Plaza",
+        "city": "Thomasstad",
+        "state": "North Carolina",
+        "zip": "95594"
+    },
+    "contact": {
+        "phone": "001-991-419-7129",
+        "servicePhone": "800215420"
+    },
+    "birthday": "1990-17-06",
+    "ip": "65.179.57.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill meet happen prove. Fear image best father. Also safe represent want site assume.\nPurpose picture dream program more conference. Rate instead conference his.",
+        "bio": "Through someone oil Mr than daughter. Simple artist piece because contain area experience.\nInformation pull hard beautiful. Care score reveal audience someone authority. Man simple make travel pick."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
