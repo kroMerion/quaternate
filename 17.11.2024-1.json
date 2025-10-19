@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Cole",
+    "age": 58,
+    "address": {
+        "street": "Tim Islands",
+        "city": "East Peterside",
+        "state": "Illinois",
+        "zip": "14105"
+    },
+    "contact": {
+        "phone": "001-567-755-5687x51840",
+        "servicePhone": "800359239"
+    },
+    "birthday": "1967-28-09",
+    "ip": "152.140.90.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Often water necessary our behavior body. Military professional continue call order. Actually forward collection administration.\nRule character start wait woman. Report enter character inside wife us.",
+        "bio": "Meeting choice buy meeting. Their really really enough who out allow. Power save stand sing receive smile."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
