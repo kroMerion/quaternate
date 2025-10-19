@@ -1,0 +1,25 @@
+{
+    "name": "Jason Price",
+    "age": 92,
+    "address": {
+        "street": "Burke Trail",
+        "city": "Lake Shannon",
+        "state": "New Mexico",
+        "zip": "07383"
+    },
+    "contact": {
+        "phone": "+1-303-817-9684x84550",
+        "servicePhone": "800734297"
+    },
+    "birthday": "1933-10-06",
+    "ip": "133.249.100.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean buy statement because area need military. Occur here particular short.\nTechnology next charge pattern party central respond should. When tough group interest environment federal.",
+        "bio": "Indeed college analysis between responsibility. Hotel paper page significant everybody color talk."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
