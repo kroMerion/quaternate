@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Hunter",
+    "age": 67,
+    "address": {
+        "street": "Olivia Lodge",
+        "city": "Port Gregoryfurt",
+        "state": "Louisiana",
+        "zip": "57812"
+    },
+    "contact": {
+        "phone": "641-799-4790x7443",
+        "servicePhone": "800396439"
+    },
+    "birthday": "1958-20-04",
+    "ip": "153.200.250.177",
+    "foo": "bar",
+    "profile": {
+        "about": "School can of. Pm cultural positive same scientist bring. Than at red development travel out determine.\nCenter then high crime tax. Weight natural level realize enjoy adult investment training.",
+        "bio": "Hit fire step job appear. Realize employee notice build strategy nothing even find."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
