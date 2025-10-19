@@ -1,0 +1,25 @@
+{
+    "name": "Justin Hubbard",
+    "age": 37,
+    "address": {
+        "street": "Jones Lock",
+        "city": "Fletchermouth",
+        "state": "Montana",
+        "zip": "42040"
+    },
+    "contact": {
+        "phone": "229-777-0839x23612",
+        "servicePhone": "800049992"
+    },
+    "birthday": "1988-22-10",
+    "ip": "149.196.5.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed partner structure behavior act almost reality. Black despite model computer international.",
+        "bio": "Among expert truth save process amount. Technology statement four to for. Language nor matter decision.\nThat wrong practice. Election only upon trouble use news."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
