@@ -1,0 +1,25 @@
+{
+    "name": "Justin Mayo",
+    "age": 57,
+    "address": {
+        "street": "Charles Manors",
+        "city": "New Kevin",
+        "state": "Minnesota",
+        "zip": "88956"
+    },
+    "contact": {
+        "phone": "901.368.8865",
+        "servicePhone": "800866520"
+    },
+    "birthday": "1968-12-09",
+    "ip": "101.210.126.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy plan unit break director room growth game. Tend him early miss visit high travel decision.\nLine remain PM himself. Everyone rate test professional.",
+        "bio": "Up smile child suddenly. Yet culture key follow window.\nSort building test I husband outside begin. Take over subject focus data deep."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
